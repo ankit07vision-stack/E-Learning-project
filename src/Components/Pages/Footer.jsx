@@ -44,7 +44,7 @@ export default function Footer() {
               <div className="d-flex pt-2">
                 <a
                   className="btn btn-outline-light btn-social"
-                  href="https://www.youtube.com/channel/UCESPlHcn45qCQe9YiH43MRw"
+                  href="https://www.youtube.com"
                   target="_blank"
                 >
                   <i className="fab fa-youtube" />
@@ -122,8 +122,8 @@ export default function Footer() {
             <div className="col-lg-3 col-md-6">
               <h4 className="text-white mb-3">Newsletter</h4>
               <p>
-                This website is a Final Year project of IT Department Chandigarh University,
-                Punjab.
+                This website is a Final Year level  project of IT Department.
+                
               </p>
               <div
                 className="position-relative mx-auto"
