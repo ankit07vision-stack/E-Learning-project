@@ -44,7 +44,7 @@ export default function Footer() {
               <div className="d-flex pt-2">
                 <a
                   className="btn btn-outline-light btn-social"
-                  href="https://www.youtube.com"
+                  href="nothing.nothing.com"
                   target="_blank"
                 >
                   <i className="fab fa-youtube" />
