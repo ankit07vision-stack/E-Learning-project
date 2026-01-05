@@ -158,7 +158,7 @@ export default function Footer() {
                   href="https://www.linkedin.com/in/ankit-kumar-aa585a231/"
                   target="_blank"
                 >
-                   IT Dept final year student
+                  Ankit Kumar
                 </a>
                 <br />
                 <br />
