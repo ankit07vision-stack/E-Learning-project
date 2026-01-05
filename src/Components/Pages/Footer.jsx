@@ -155,7 +155,7 @@ export default function Footer() {
                 , All Right Reserved. Designed By{" "}
                 <a
                   className="border-bottom"
-                  href="https://www.linkedin.com/in/basant-kumar-bharati"
+                  href="https://www.linkedin.com/in/ankit-kumar-aa585a231/"
                   target="_blank"
                 >
                    IT Dept final year student
