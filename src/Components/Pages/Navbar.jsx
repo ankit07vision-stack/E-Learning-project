@@ -111,13 +111,13 @@ export default function Navbar() {
               Log out
             </button>
           ) : (
-            <button
-              className="btn btn-primary py-4 px-lg-5 d-none d-lg-block"
-              onClick={() => loginWithRedirect()}
-            >
-              Join Now<i className="fa fa-arrow-right ms-3"></i>
-            </button>
-          )}
+  <Link
+    to="/your-path" // Yahan apna naya path likhein (e.g., /signup)
+    className="btn btn-primary py-4 px-lg-5 d-none d-lg-block"
+  >
+    Join Now<i className="fa fa-arrow-right ms-3"></i>
+  </Link>
+)}
         </div>
       </nav>
     </>
